@@ -41,7 +41,7 @@ reason = st.selectbox("Reason for Loan", [
     "home_improvement",
     "major_purchase",
     "other",
-    "debt_consolidation"
+    "debt_conslidation"
 ])
 
 fico_group = st.selectbox("FICO Score Group", [
